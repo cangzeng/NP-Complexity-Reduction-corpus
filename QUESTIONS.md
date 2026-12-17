@@ -65,6 +65,43 @@ Receipt: a table of the ten bridging hypotheses with their verbatim statements, 
 *identical* / *equivalent* / *distinct* per pair. Until that table exists, any claim that "the arc
 stands or falls together" is unsupported.
 
+## NP3 candidate questions — A2, H2, K (registered 2026-12-17)
+
+These eleven candidates were lifted from the `Open problems` paragraphs of the three newly added papers. Every quote-prefix below is verbatim in both the text track and the PDF after whitespace folding. All eleven were classified as mathematics and registered as `ROW-2026-0249` … `ROW-2026-0259`; no physics or falsification rows were opened (see `docs/_np3_feasibility.md`).
+
+- **NP3-01 (math, ROW-2026-0249) — average-case tight values.** Source: `attachments/text/ATT-A2.md` (A2 Appendix F, F1), quote-prefix `F1: what are the average-case tight values of the three interfaces?`
+  Question: what are the average-case tight values of the three interfaces O, M, M+? The paper determines only the worst-case tight values Θ(√N), Θ(N), Θ(log N).
+
+- **NP3-02 (math, ROW-2026-0250) — identification inside a bounded-parameter analytic family.** Source: `attachments/text/ATT-A2.md` (A2 Appendix F, F2), quote-prefix `the optimal identification scheme from finite observation inside a bounded-parameter`
+  Question: what is the optimal identification scheme from finite observation inside a bounded-parameter analytic family?
+
+- **NP3-03 (math, ROW-2026-0251) — interval-intersection query type.** Source: `attachments/text/ATT-A2.md` (A2 Appendix F, F3), quote-prefix `F3: if the query type is interval intersection without a specified side, is`
+  Question: if the query type is interval intersection without a specified side, is the tight value of M+ still Θ(log N)?
+
+- **NP3-04 (math, ROW-2026-0252) — tail count.** Source: `attachments/text/ATT-H2.md` (H2 Appendix E, first open problem), quote-prefix `number of tail terms requires a tail count.`
+  Question: can the bound replace the total number N by the number of tail terms, which requires a tail count?
+
+- **NP3-05 (math, ROW-2026-0253) — spectral spacing factor.** Source: `attachments/text/ATT-H2.md` (H2 Appendix E, second open problem), quote-prefix `requires an equidistant or nearly equidistant spectrum.`
+  Question: when does the spectral spacing give the factor (1 − e^{−κδ})^{-1}, which requires an equidistant or nearly equidistant spectrum?
+
+- **NP3-06 (math, ROW-2026-0254) — explicit κ for WZW models.** Source: `attachments/text/ATT-H2.md` (H2 Appendix E, third open problem), quote-prefix `explicit value of κ for a general Wess–Zumino–Witten model requires a model-by-model`
+  Question: what is the explicit value of κ for a general Wess–Zumino–Witten model; the paper leaves it to model-by-model computation.
+
+- **NP3-07 (math, ROW-2026-0255) — asymptotics of Δ*(n, ε).** Source: `attachments/text/ATT-H2.md` (H2 Appendix E, fourth open problem), quote-prefix `the asymptotics of ∆∗(n, ε) in the family case requires an explicit`
+  Question: what are the asymptotics of Δ*(n, ε) in the family case, which requires an explicit formula for S_{00}^{(n)}?
+
+- **NP3-08 (math, ROW-2026-0256) — attainable maximum at d ≥ 4.** Source: `attachments/text/ATT-K.md` (K Appendix E, first open problem), quote-prefix `The attainable maximum at d ≥4 and B = 1: enumeration has not been carried`
+  Question: what is the attainable maximum number of separated vectors at d ≥ 4 and B = 1? Enumeration has not been carried out; d = 4 already has 80 non-zero vectors.
+
+- **NP3-09 (math, ROW-2026-0257) — separation beyond the box count.** Source: `attachments/text/ATT-K.md` (K Appendix E, second open problem), quote-prefix `beyond the box count: the structural information is not used, and no refinement is given`
+  Question: what sufficient condition for separation goes beyond the box count by using the structural information that the box count discards?
+
+- **NP3-10 (math, ROW-2026-0258) — sharper class-number bounds.** Source: `attachments/text/ATT-K.md` (K Appendix E, third open problem), quote-prefix `Class-number bounds sharper than`
+  Question: can the explicit class-number bound h_K ≤ Σ_{m≤x} d(m) be sharpened with deeper analytic or geometric tools?
+
+- **NP3-11 (math, ROW-2026-0259) — common abstraction of the three channels.** Source: `attachments/text/ATT-K.md` (K Appendix E, fourth open problem), quote-prefix `A common abstraction of the three channels, for instance a categorical`
+  Question: is there a common abstraction of the arithmetic, linear, and combinatorial channels (for example a categorical formulation)? The paper does not attempt it.
+
 ## Measurement note (not a row)
 
 The README's Introduction is the only summary used to seed these candidates. No full-text reading was

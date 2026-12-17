@@ -22,4 +22,7 @@ located in both tracks; a row without a located quote stays out of this table on
 
 | source | downstream shape |
 |---|---|
-| (pending) | (each row is added when its quote is located in both tracks) |
+| `ATT-A` (Complexity Reduction A) | `ATT-A2` — companion negative propositions on representation invariance and the information deficit of finite observation; cross-reference, not equivalence |
+| `ATT-H` (Complexity Reduction H) | `ATT-H2` — S-matrix representation of solution-space dimension in unitary rational CFT and the truncation window; refinement, not equivalence |
+| `ATT-K` (Complexity Reduction K) | independent companion on capacity of algebraic coding: class-number upper bounds, linearly separable counts, subset-sum box counts |
+| `ATT-A2`, `ATT-H2`, `ATT-K` open problems | registered in `agent-math-ledger` as `ROW-2026-0249` … `ROW-2026-0259` (11 math rows; 0 physics, 0 falsification) |
